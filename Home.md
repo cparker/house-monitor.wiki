@@ -13,6 +13,6 @@ The server and misc utilities are all written in [Node.js](https://nodejs.org/en
 with [google charts](https://developers.google.com/chart/?hl=en) and [nginx](https://www.nginx.com/resources/wiki/) handles http.
 
 ## Block Diagram
-![block diagram](http://imgur.com/uXWLznZ)
+![block diagram](http://i.imgur.com/uXWLznZ.png)
 
 
